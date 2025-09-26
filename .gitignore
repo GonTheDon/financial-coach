@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.devcontainer
+*.log
+coverage
+playwright-report
+prisma/dev.db
+prisma/dev.db-journal
+
