@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.env
+.dev.db
+prisma/dev.db
+*.log
+coverage
+playwright-report
+prisma/migrations/*/migration.sql-journal
+tsconfig.tsbuildinfo
